@@ -1,0 +1,49 @@
+{
+  "fp": [
+    {"id": "c1", "name": "Azizbek Karimov", "phone": "+998 90 123-45-67", "plan": "Oylik", "status": "Faol", "left": "12 kun qoldi", "debt": "0 so‘m", "branch": "Chilonzor", "start": "02.11.2025", "end": "02.12.2025"},
+    {"id": "c2", "name": "Malika Tosheva", "phone": "+998 91 234-56-78", "plan": "Yillik", "status": "Faol", "left": "184 kun qoldi", "debt": "0 so‘m", "branch": "Yunusobod", "start": "15.06.2025", "end": "15.06.2026"},
+    {"id": "c3", "name": "Sardor Ergashev", "phone": "+998 93 345-67-89", "plan": "12 tashrif", "status": "Faol", "left": "7 tashrif qoldi", "debt": "0 so‘m", "branch": "Chilonzor", "start": "20.11.2025", "end": "20.12.2025"},
+    {"id": "c4", "name": "Nilufar Qodirova", "phone": "+998 94 456-78-90", "plan": "Oylik", "status": "Qarz", "left": "4 kun qoldi", "debt": "350 000 so‘m", "branch": "Yunusobod", "start": "18.11.2025", "end": "18.12.2025"},
+    {"id": "c5", "name": "Jasur Aliyev", "phone": "+998 97 567-89-01", "plan": "12 tashrif", "status": "Tugagan", "left": "0 tashrif", "debt": "0 so‘m", "branch": "Chilonzor", "start": "10.10.2025", "end": "09.11.2025"},
+    {"id": "c6", "name": "Dilnoza Rahimova", "phone": "+998 98 678-90-12", "plan": "Oylik", "status": "Faol", "left": "21 kun qoldi", "debt": "0 so‘m", "branch": "Yunusobod", "start": "12.11.2025", "end": "12.12.2025"}
+  ],
+  "pp": [
+    {"id": "p1", "date": "28.11.2025", "client": "Azizbek Karimov", "amount": "350 000 so‘m", "method": "Karta", "status": "To‘langan"},
+    {"id": "p2", "date": "28.11.2025", "client": "Nilufar Qodirova", "amount": "150 000 so‘m", "method": "Naqd", "status": "Qisman", "note": "Qarzga qisman to‘lov"},
+    {"id": "p3", "date": "27.11.2025", "client": "Sardor Ergashev", "amount": "420 000 so‘m", "method": "Karta", "status": "To‘langan"},
+    {"id": "p4", "date": "27.11.2025", "client": "Dilnoza Rahimova", "amount": "350 000 so‘m", "method": "Naqd", "status": "To‘langan"},
+    {"id": "p5", "date": "26.11.2025", "client": "Malika Tosheva", "amount": "3 200 000 so‘m", "method": "Karta", "status": "To‘langan"},
+    {"id": "p6", "date": "25.11.2025", "client": "Jasur Aliyev", "amount": "420 000 so‘m", "method": "Naqd", "status": "Qarz"}
+  ],
+  "mp": [
+    {"name": "Bekzod Xolmatov", "id": "s1", "phone": "+998 90 111-22-33", "role": "Admin", "branch": "Chilonzor", "duty": "Klub boshqaruvi", "initials": "BX", "color": "#7C3AED", "permissions": ["Mijozlarni ko‘rish", "Mijoz qo‘shish", "To‘lov qo‘shish", "Davomat belgilash", "Hisobot ko‘rish"]},
+    {"name": "Kamola Saidova", "id": "s2", "phone": "+998 91 222-33-44", "role": "Xodim", "branch": "Yunusobod", "duty": "Mijozlarni kutib olish", "initials": "KS", "color": "#10B981", "permissions": ["Mijozlarni ko‘rish", "Davomat belgilash", "To‘lov qo‘shish"]},
+    {"name": "Timur Abdullayev", "id": "s3", "phone": "+998 93 333-44-55", "role": "Trener", "branch": "Chilonzor", "duty": "Kuch mashqlari", "initials": "TA", "color": "#0F172A", "permissions": ["Mijozlarni ko‘rish", "Davomat belgilash"]},
+    {"name": "Sabina Karimova", "id": "s4", "phone": "+998 94 444-55-66", "role": "Trener", "branch": "Yunusobod", "duty": "Yoga va stretching", "initials": "SK", "color": "#F59E0B", "permissions": ["Mijozlarni ko‘rish"]},
+    {"name": "Otabek Rustamov", "id": "s5", "phone": "+998 97 555-66-77", "role": "Xodim", "branch": "Chilonzor", "duty": "Kechki smena", "initials": "OR", "color": "#06B6D4", "permissions": ["Mijozlarni ko‘rish", "Davomat belgilash"]}
+  ],
+  "vp": [
+    {"id": "i1", "name": "Ganetel 20kg", "category": "Uskuna", "qty": 4, "price": "1 850 000 so‘m", "branch": "Chilonzor"},
+    {"id": "i2", "name": "Protein Bar", "category": "Ichimlik", "qty": 32, "price": "45 000 so‘m", "branch": "Chilonzor"},
+    {"id": "i3", "name": "Sochiq", "category": "Forma", "qty": 50, "price": "65 000 so‘m", "branch": "Yunusobod"},
+    {"id": "i4", "name": "Tozalash vositasi", "category": "Tozalash", "qty": 12, "price": "120 000 so‘m", "branch": "Yunusobod"}
+  ],
+  "hp": [
+    {"id": "e1", "cat": "Ijara", "desc": "Chilonzor filiali — noyabr", "amount": "28 000 000 so‘m", "date": "01.11.2025"},
+    {"id": "e2", "cat": "Uskuna", "desc": "Gantel to‘plami va texnik xizmat", "amount": "6 400 000 so‘m", "date": "14.11.2025"},
+    {"id": "e3", "cat": "Marketing", "desc": "Instagram va target reklama", "amount": "3 800 000 so‘m", "date": "19.11.2025"},
+    {"id": "e4", "cat": "Tozalash", "desc": "Tozalash vositalari va xizmat", "amount": "1 650 000 so‘m", "date": "22.11.2025"}
+  ],
+  "yp": [
+    {"id": "a1", "time": "07:42", "date": "@today", "client": "Azizbek Karimov", "branch": "Chilonzor", "status": "Keldi", "markedBy": "Kamola Saidova"},
+    {"id": "a2", "time": "08:05", "date": "@today", "client": "Malika Tosheva", "branch": "Yunusobod", "status": "Keldi", "markedBy": "Otabek Rustamov"},
+    {"id": "a3", "time": "08:31", "date": "@today", "client": "Sardor Ergashev", "branch": "Chilonzor", "status": "Keldi", "markedBy": "Kamola Saidova"},
+    {"id": "a4", "time": "09:12", "date": "@today", "client": "Dilnoza Rahimova", "branch": "Yunusobod", "status": "Kechikdi", "markedBy": "Kamola Saidova"},
+    {"id": "a5", "time": "18:20", "date": "@yesterday", "client": "Jasur Aliyev", "branch": "Chilonzor", "status": "Kechikdi", "markedBy": "Otabek Rustamov"}
+  ],
+  "gp": [
+    {"id": "sale-1", "date": "@today", "time": "09:18", "product": "Protein Bar", "client": "Azizbek Karimov", "qty": 2, "price": "45 000 so‘m", "total": "90 000 so‘m", "totalValue": 90000, "method": "Karta", "seller": "Admin"},
+    {"id": "sale-2", "date": "@today", "time": "11:04", "product": "Sochiq", "client": "Oddiy mijoz", "qty": 1, "price": "65 000 so‘m", "total": "65 000 so‘m", "totalValue": 65000, "method": "Naqd", "seller": "Admin"},
+    {"id": "sale-3", "date": "@yesterday", "time": "17:42", "product": "Protein Bar", "client": "Malika Tosheva", "qty": 3, "price": "45 000 so‘m", "total": "135 000 so‘m", "totalValue": 135000, "method": "Naqd", "seller": "Direktor"}
+  ]
+}

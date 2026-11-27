@@ -1,0 +1,21 @@
+{
+  "name": "novafit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NovaFIT gym management web app with Node.js backend and SQLite database",
+  "main": "server.js",
+  "scripts": {
+    "nova": "node server.js",
+    "start": "npm run nova",
+    "dev": "node --watch server.js",
+    "seed": "node server.js --seed",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "express": "^5.3.0"
+  }
+}
